@@ -1,0 +1,88 @@
+{
+  "user": "stilljade",
+  "displayName": "Jade",
+  "handle": "@stilljade",
+  "since": 2016,
+  "timezone": "Asia/Shanghai",
+  "epigraph": {
+    "lines": [
+      "静故了群动，",
+      "空故纳万境。"
+    ],
+    "source": "苏轼 · 送参寥师",
+    "author": "静玉"
+  },
+  "tagline": {
+    "zh": "用 AI 与代码造一些顺手的小工具",
+    "en": "Building quiet tools & multi-agent workflows with AI."
+  },
+  "lately": {
+    "prefixZh": "最近在打磨",
+    "prefixEn": "Lately: refining",
+    "fallback": "cowork-compendium"
+  },
+  "sections": {
+    "works": {
+      "zh": "器 录",
+      "en": "selected works"
+    },
+    "year": {
+      "zh": "岁 时 记",
+      "en": "the past year"
+    }
+  },
+  "works": [
+    {
+      "index": "壹",
+      "slug": "cowork-compendium",
+      "repo": "stilljade/cowork-compendium",
+      "name": "cowork-compendium",
+      "shortLabel": "Co-Work",
+      "fallbackLanguage": "Python",
+      "zh": "本地多 AI 协作工作流、标准作业模板与轻量启动套件",
+      "en": "Practical local multi-AI collaboration workflow, SOP templates, and starter kit."
+    },
+    {
+      "index": "贰",
+      "slug": "dsh-experimental-agent-team-web",
+      "repo": "stilljade/dsh-experimental-agent-team-web",
+      "name": "dsh-experimental-agent-team-web",
+      "shortLabel": "Agent Team",
+      "fallbackLanguage": "TypeScript",
+      "zh": "面向多代理协同实验的轻量 Web 编排与可视化面板",
+      "en": "External Agent Teams web bundle for multi-agent harness experimentation."
+    },
+    {
+      "index": "叁",
+      "slug": "bug-verdict",
+      "repo": "stilljade/bug-verdict",
+      "name": "bug-verdict",
+      "shortLabel": "Bug Verdict",
+      "fallbackLanguage": "Markdown",
+      "zh": "证据优先的缺陷定位与修复闭环技能集，拒绝猜测式排障",
+      "en": "Evidence-first bug investigation and fix workflow built for coding agents."
+    },
+    {
+      "index": "肆",
+      "slug": "figma-design-delivery-plugin",
+      "repo": "stilljade/figma-design-delivery-plugin",
+      "name": "figma-design-delivery-plugin",
+      "shortLabel": "Figma Delivery",
+      "fallbackLanguage": "Python",
+      "zh": "连接设计稿与工程交付的自动化标注、导出与校验插件",
+      "en": "Automated design-to-engineering handoff helper for cleaner Figma deliveries."
+    }
+  ],
+  "footer": {
+    "zh": "",
+    "en": "In stillness, all motion becomes clear.",
+    "sealChar": "玉",
+    "colophon": "STILLJADE"
+  },
+  "visual": {
+    "wideWidth": 840,
+    "narrowWidth": 420,
+    "bannerHeightWide": 310,
+    "bannerHeightNarrow": 210
+  }
+}

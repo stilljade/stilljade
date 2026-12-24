@@ -1,0 +1,7 @@
+.cache/
+node_modules/
+preview.html
+data/banners/
+data/scrolls/
+.DS_Store
+*.log

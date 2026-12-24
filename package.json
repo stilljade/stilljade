@@ -1,0 +1,21 @@
+{
+  "name": "stilljade-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimalist celadon-jade editorial GitHub profile generator for @stilljade.",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "glyphs": "node scripts/glyphs.mjs",
+    "fetch": "node scripts/fetch.mjs",
+    "render": "node scripts/render.mjs",
+    "sanitize": "node scripts/sanitize.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs"
+  },
+  "dependencies": {
+    "opentype.js": "^1.3.4"
+  }
+}
