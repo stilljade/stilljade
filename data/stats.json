@@ -1,14 +1,14 @@
 {
-  "fetchedAt": "2026-12-25T23:27:35.622Z",
+  "fetchedAt": "2026-12-26T22:50:32.597Z",
   "profileUser": "stilljade",
   "user": {
-    "publicRepos": 10,
+    "publicRepos": 11,
     "followers": 0,
     "since": 2016
   },
   "lately": {
-    "repo": "cowork-compendium",
-    "pushedAt": "2026-12-25T03:13:11Z"
+    "repo": "kw-codereview",
+    "pushedAt": "2026-12-26T18:35:00Z"
   },
   "works": {
     "stilljade/cowork-compendium": {
@@ -16,7 +16,7 @@
       "forks": 0,
       "language": "Python",
       "createdAt": "2026-12-02T03:25:49Z",
-      "pushedAt": "2026-12-25T03:13:11Z"
+      "pushedAt": "2026-12-26T09:18:00Z"
     },
     "stilljade/dsh-experimental-agent-team-web": {
       "stars": 2,
@@ -41,7 +41,7 @@
     }
   },
   "contributions": {
-    "total": 219,
+    "total": 225,
     "days": [
       {
         "date": "2025-12-21",
@@ -1522,6 +1522,10 @@
       {
         "date": "2026-12-25",
         "count": 1
+      },
+      {
+        "date": "2026-12-26",
+        "count": 6
       }
     ]
   }
