@@ -3,11 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Minimalist celadon-jade editorial GitHub profile generator for @stilljade.",
+  "description": "GitHub profile generator for @stilljade.",
   "engines": {
     "node": ">=20.0.0"
   },
   "scripts": {
+    "test": "node --test",
     "glyphs": "node scripts/glyphs.mjs",
     "fetch": "node scripts/fetch.mjs",
     "render": "node scripts/render.mjs",

@@ -6,16 +6,21 @@
   "timezone": "Asia/Shanghai",
   "epigraph": {
     "lines": [
-      "静故了群动，",
-      "空故纳万境。"
+      "如切如磋",
+      "如琢如磨"
     ],
-    "source": "苏轼 · 送参寥师",
+    "source": "诗经 · 淇奥",
     "author": "静玉"
   },
   "tagline": {
-    "zh": "用 AI 与代码造一些顺手的小工具",
-    "en": "Building quiet tools & multi-agent workflows with AI."
+    "zh": "打磨顺手的开发工具与 AI 工作流",
+    "en": "I build tools to review code and coordinate AI agents."
   },
+  "highlights": [
+    { "repo": "cowork-compendium", "name": "Co-Work" },
+    { "repo": "kwcr", "name": "kwcr" },
+    { "repo": "bug-verdict", "name": "Bug Verdict" }
+  ],
   "lately": {
     "prefixZh": "最近在打磨",
     "prefixEn": "Lately: refining",
@@ -79,10 +84,11 @@
     "sealChar": "玉",
     "colophon": "STILLJADE"
   },
-  "visual": {
-    "wideWidth": 840,
-    "narrowWidth": 420,
-    "bannerHeightWide": 310,
-    "bannerHeightNarrow": 210
+  "artwork": {
+    "file": "exia-gn.png",
+    "alt": "GN-001 Gundam Exia · Mobile Suit Gundam 00 fan edit",
+    "source": "https://mp.weixin.qq.com/s/KmjIXTEbpmwoik-dGIxGcQ",
+    "artist": "哈卅Key",
+    "sha256": "6058c027d8874b74230587f71ab867ae4d1b6c5794eb8f1f80489e3e79bf10ec"
   }
 }
