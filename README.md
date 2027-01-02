@@ -1,4 +1,4 @@
-<img src="./assets/exia-gn.png" alt="GN-001 Gundam Exia · Mobile Suit Gundam 00 fan edit" width="100%">
+<img src="https://raw.githubusercontent.com/stilljade/stilljade/b035a20445ccbac52218bff06becc9689dae29f1/assets/exia-gn.png" alt="GN-001 Gundam Exia · Mobile Suit Gundam 00 fan edit" width="100%">
 
 <p>
   <strong>Jade</strong> &nbsp; 如切如磋，如琢如磨。<br>
